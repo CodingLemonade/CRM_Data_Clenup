@@ -1,2 +1,2 @@
 # CRM_Data_Clenup
-Cleaned, standardized, and prepared a complex CRM dataset for accurate reporting, segmentation, and system import.
+Cleaned, standardized, and prepared a complex CRM dataset for accurate reporting, segmentation, and system import. The project included duplicate identification, contact and company record consolidation, email and phone validation, field normalization, lifecycle stage review, company association checks, and import-error resolution. Documentation was also created to define cleanup rules, data-quality standards, field mappings, and governance processes. The final dataset demonstrated how structured CRM maintenance can improve reporting reliability, sales productivity, and overall database integrity.
